@@ -23,7 +23,7 @@ On Windows 7, Eclipse uses the Segoe UI font by default.  This differs substanti
 - General -> Appearance -> Colors and Fonts
 - Basic -> Text Font
 - Edit...
-- <Select your font, e.g. Courier New 10>
+- [Select your font, e.g. Courier New 10]
 - Basic -> Text Editor Block Selection Font
 - Edit...
 - Select your font
@@ -53,9 +53,14 @@ To easily identify TODO markers that you've left in the code...
 - Window -> Preferences
 - Java -> Compiler -> Task Tags
 - New...
-  - Tag = Your initials
+  - Tag = [Your initials]
   - Priority = High
   - OK
 - Select your new tag and click "Default"
 - Apply
 - Confirm the full rebuild
+
+You can filter the Tasks view via the small downward pointing triangle -> Configure Contents -> New
+- Name = Personal Filter
+- Scope = On any element
+- Description contains [your initials]
