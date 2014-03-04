@@ -7,13 +7,15 @@ These instructions cover the installation and configuration of Eclispe to suppor
 - Start Eclipse, choosing a workspace location of your choice.
 
 ##Standard settings##
-- Import the standard settings.
-  - File -> Import -> General -> Preferences -> Next
-  - From preference file -> eclipse.epf (in the repository root)
-  - Ensure Import All is checked
-  - Finish
-  - File -> Restart
-  - Windows -> Preferences -> Java -> Code Style -> Formatter.  Change 'Active profile' to anything other than 'GGP Conventions' and Apply it.  Then change back again and Apply it.
+
+Import the standard settings.
+
+- File -> Import -> General -> Preferences -> Next
+- From preference file -> eclipse.epf (in the repository root)
+- Ensure Import All is checked
+- Finish
+- File -> Restart
+- Windows -> Preferences -> Java -> Code Style -> Formatter.  Change 'Active profile' to anything other than 'GGP Conventions' and Apply it.  Then change back again and Apply it.
 
 ##Optional settings##
 
