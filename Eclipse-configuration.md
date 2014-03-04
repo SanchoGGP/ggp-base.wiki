@@ -19,28 +19,6 @@ These instructions cover the installation and configuration of Eclispe to suppor
 
 The following are entirely optional, but you might find them useful.
 
-###Font###
-
-On Windows 7, Eclipse uses the Segoe UI font by default.  This differs substantially from previous releases of Eclipse / Windows.  To switch back to Courier New, do the following.
-
-- Window -> Preferences
-- General -> Appearance -> Colors and Fonts
-- Basic -> Text Font
-- Edit...
-- [Select your font, e.g. Courier New 10]
-- Basic -> Text Editor Block Selection Font
-- Edit...
-- Select your font
-
-###Asserts###
-
-To enable asserts by default...
-
-- Window -> Preferences
-- Java -> Installed JREs
-- Select the checked JRE and click Edit...
-- Add ```-ea``` to the Default VM Arguments
-
 ###Content Assist###
 
 If your machine is powerful enough, you can enable immediate content assist...
@@ -68,3 +46,25 @@ You can filter the Tasks view via the small downward pointing triangle -> Config
 - Name = Personal Filter
 - Scope = On any element
 - Description contains [your initials]
+
+###Asserts###
+
+To enable asserts by default...
+
+- Window -> Preferences
+- Java -> Installed JREs
+- Select the checked JRE and click Edit...
+- Add ```-ea``` to the Default VM Arguments
+
+###Font###
+
+On Windows 7, Eclipse uses the Segoe UI font by default.  This differs substantially from previous releases of Eclipse / Windows.  To switch back to Courier New, do the following.
+
+- Window -> Preferences
+- General -> Appearance -> Colors and Fonts
+- Basic -> Text Font
+- Edit...
+- [Select your font, e.g. Courier New 10]
+- Basic -> Text Editor Block Selection Font
+- Edit...
+- Select your font
