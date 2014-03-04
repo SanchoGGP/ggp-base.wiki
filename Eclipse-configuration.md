@@ -3,7 +3,7 @@ These instructions cover the installation and configuration of Eclispe to suppor
 ##Installation##
 
 - Download [Eclipse Kepler SR2](http://www.eclipse.org/downloads/packages/eclipse-standard-432/keplersr2) 64-bit.
-- Install Eclipse, accepting the default options.
+- Install Eclipse, choosing a workspace location of your choice.
 
 ##Standard settings##
 - Import the standard settings.
