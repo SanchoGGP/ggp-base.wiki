@@ -2,4 +2,4 @@
 ## MCTS selection policy
 
 - [_Algorithms for the multi-armed bandit problem_](http://www.cs.mcgill.ca/~vkules/bandits.pdf), Kuleshov & Precup, 2010?
-- [_On Bayesian Upper Confidence Bounds for Bandit Problems_], Kaufmann et al., 2012.
+- [_On Bayesian Upper Confidence Bounds for Bandit Problems_](http://jmlr.org/proceedings/papers/v22/kaufmann12/kaufmann12.pdf), Kaufmann et al., 2012.
