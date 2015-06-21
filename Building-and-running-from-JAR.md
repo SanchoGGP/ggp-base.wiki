@@ -1,4 +1,4 @@
-## Create a Sancho JAR
+## Creating a Sancho JAR
 
 1. In Eclipse right-click the package node in package explorer for Sancho (`org.ggp.base.player.gamer.statemachine.sancho`) and select 'Export...'.
 2. In the wizard that results select Java\Runnable JAR file on the first page.
