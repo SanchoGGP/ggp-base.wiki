@@ -1,15 +1,26 @@
 ## Creating a Sancho JAR
 
-1. In Eclipse right-click the package node in package explorer for Sancho (`org.ggp.base.player.gamer.statemachine.sancho`) and select 'Export...'.
+1. In Eclipse right-click the package node in package explorer for Sancho (`org.ggp.base.player.gamer.statemachine.sancho`) and select "Export...".
 2. In the wizard that results select Java\Runnable JAR file on the first page.
-3. In the next page select launch configuration 'Player - GGP Base', with the first library handling option (Extract required libraries into generated JAR), and exporting to 'Sancho.jar', then hit Finish.
+3. In the next page...
+  - Select the correct launch configuration from the drop down.  For headless systems, choose a `PlayerRunner`-based configuration.  For everything else, choose a `Player` configuration.
+
+  - Select the first library handling option ("Extract required libraries into generated JAR")
+  - Export to "Sancho.jar"
+  - Hit "Finish".
 
 ## Running from a JAR
 
-### Windows
+### Windows (& Linux with X11)
 
-`<to follow>`
+`java -XX:+UseG1GC -Xmx5g -d64 -jar Sancho.jar`
 
-### Linux
+### Headless systems
 
-`while :; do java -XX:+UseG1GC -Xmx3g -d64 -jar Sancho.jar 9147 Sancho; done`
+On headless systems, the basic invocation is...
+
+`java -XX:+UseG1GC -Xmx5g -d64 -jar Sancho.jar 9147 Sancho`
+
+...but this terminates after a single game, so you'll need to run in a loop.  For example, on Linux...
+
+`while :; do java -XX:+UseG1GC -Xmx5g -d64 -jar Sancho.jar 9147 Sancho; done`
