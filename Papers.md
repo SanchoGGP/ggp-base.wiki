@@ -8,3 +8,9 @@ A collection of relevant papers.
 (https://dke.maastrichtuniversity.nl/m.winands/documents/StankiewiczACG2011.pdf)
 - [_N-Grams and the Last-Good-Reply Policy applied in General Game Playing_]
 (http://www.ru.is/~yngvi/pdf/TakWB12.pdf)
+
+## Parallel MCTS
+
+- [Distributed Monte-Carlo Tree Search for Games with Team of Cooperative Agents](https://is.cuni.cz/webapps/zzp/download/120137197), Filip, 2013
+- [Parallel Monte-Carlo Tree Search](https://dke.maastrichtuniversity.nl/m.winands/documents/multithreadedMCTS2.pdf), Chaslot et al., 2008
+- [On the Parallelization of UCT](http://www.lamsade.dauphine.fr/~cazenave/papers/parallelUCT.pdf), Cazenave & Jouandeau, 2007
