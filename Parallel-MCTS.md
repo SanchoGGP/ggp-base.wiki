@@ -22,6 +22,8 @@ An early paper, most of which has been superseded.
 2. Root parallelization with occasional cross-thread updates
 3. Leaf parallelization done badly (w/o virtual losses and with all threads doing rollouts from the same node and the master thread waiting for results)
 
+Results were fairly flat across the different methods.
+
 - Using method (1) gives nearly all of the benefits.
 - Method (2) is better than 1 when the number of iterations in increased from 3,000 to 10,000.
 - Method (3) lies between (1) and (2).
