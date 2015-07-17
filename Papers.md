@@ -11,7 +11,8 @@ A collection of relevant papers.
 
 ## Parallel MCTS
 
-- [Distributed Monte-Carlo Tree Search for Games with Team of Cooperative Agents](https://is.cuni.cz/webapps/zzp/download/120137197), Filip, 2013.
-- [Scalable Distributed Monte-Carlo Tree Search](https://www.aaai.org/ocs/index.php/SOCS/SOCS11/paper/download/4023/4374), Yoshizoe et al., 2011.
-- [Parallel Monte-Carlo Tree Search](https://dke.maastrichtuniversity.nl/m.winands/documents/multithreadedMCTS2.pdf), Chaslot et al., 2008.
-- [On the Parallelization of UCT](http://www.lamsade.dauphine.fr/~cazenave/papers/parallelUCT.pdf), Cazenave & Jouandeau, 2007.
+- [_Distributed Monte-Carlo Tree Search for Games with Team of Cooperative Agents_](https://is.cuni.cz/webapps/zzp/download/120137197), Filip, 2013.
+- [_Scalable Distributed Monte-Carlo Tree Search_](https://www.aaai.org/ocs/index.php/SOCS/SOCS11/paper/download/4023/4374), Yoshizoe et al., 2011.
+- [_A Lock-free Multithreaded Monte-Carlo Tree Search Algorithm_](http://webdocs.cs.ualberta.ca/~mmueller/ps/enzenberger-mueller-acg12.pdf), Enzenberger & Muller, 2009
+- [_Parallel Monte-Carlo Tree Search_](https://dke.maastrichtuniversity.nl/m.winands/documents/multithreadedMCTS2.pdf), Chaslot et al., 2008.
+- [_On the Parallelization of UCT_](http://www.lamsade.dauphine.fr/~cazenave/papers/parallelUCT.pdf), Cazenave & Jouandeau, 2007.
