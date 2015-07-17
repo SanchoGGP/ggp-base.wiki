@@ -10,7 +10,7 @@
 
 ## Paper Reviews
 
-See the [Papers](https://github.com/SanchoGGP/ggp-base/wiki/Papers) page for full details, authors, links, etc..
+See [[Papers|Papers]] for full details, authors, links, etc..
 
 ### On the Parallelization of UCT
 
