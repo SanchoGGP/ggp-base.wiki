@@ -11,6 +11,8 @@ A collection of relevant papers.
 
 ## Parallel MCTS
 
+See [[Parallel MCTS|Parallel-MCTS]] for a review of these papers.
+
 - [_Distributed Monte-Carlo Tree Search for Games with Team of Cooperative Agents_](https://is.cuni.cz/webapps/zzp/download/120137197), Filip, 2013.
 - [_Scalable Distributed Monte-Carlo Tree Search_](https://www.aaai.org/ocs/index.php/SOCS/SOCS11/paper/download/4023/4374), Yoshizoe et al., 2011.
 - [_A Lock-free Multithreaded Monte-Carlo Tree Search Algorithm_](http://webdocs.cs.ualberta.ca/~mmueller/ps/enzenberger-mueller-acg12.pdf), Enzenberger & Muller, 2009
