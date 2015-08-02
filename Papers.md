@@ -18,3 +18,7 @@ See [[Parallel MCTS|Parallel-MCTS]] for a review of these papers.
 - [_A Lock-free Multithreaded Monte-Carlo Tree Search Algorithm_](http://webdocs.cs.ualberta.ca/~mmueller/ps/enzenberger-mueller-acg12.pdf), Enzenberger & Muller, 2009
 - [_Parallel Monte-Carlo Tree Search_](https://dke.maastrichtuniversity.nl/m.winands/documents/multithreadedMCTS2.pdf), Chaslot et al., 2008.
 - [_On the Parallelization of UCT_](http://www.lamsade.dauphine.fr/~cazenave/papers/parallelUCT.pdf), Cazenave & Jouandeau, 2007.
+
+## GIGA-15 Proceedings
+
+The [GIGA-15 Proceedings](http://giga15.ru.is/GIGA-15-Proceedings.pdf) contain a collection of papers, several of which are relevant.  These have been [reviewed from a Sancho perspective](https://github.com/SanchoGGP/ggp-base/wiki/GIGA-15-Reflections).
