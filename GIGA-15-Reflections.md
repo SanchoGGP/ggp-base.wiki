@@ -1,17 +1,17 @@
-These are personal reflections on the [GIGA-15 papers](http://giga15.ru.is/GIGA-15-Proceedings.pdf), particularly with respect to their relevance to Sancho.
+These are personal reflections on the [GIGA-15 papers](http://giga15.ru.is/GIGA-15-Proceedings.pdf), particularly with respect to their relevance to Sancho.  Items that are possibly worthy of a closer look in the 2015-16 time-frame are marked :microscope:.
 
 ### On the Cross-Domain Reusability of Neural Modules for General Video Game Playing
 
 All about the transfer of chunks of neural network from one game to another.  It'll be a long time (if ever) before this is relevant to us.
 
-### Width-based planning for General Video-Game Playing
+### :microscope: Width-based planning for General Video-Game Playing
 
 - Introduces "Iterated Width Search", IW(i).
 - This is a form of breadth-first search which is aggressively pruned.  For IW(i), if a new state doesn't contain a combination of i propositions that have never been set before, the state is pruned.
 - IW(1) is linear in the number of propositions, IW(2) is quadratic, etc..
 - Produces better results the MCTS over short timescales (40ms - 1s).
 - Mentions an MCTS variant which I haven't met before and might be interesting - OLMCTS.
-- Looks worthy of some further exploration.
+- :microscope: Looks worthy of some further exploration.
 
 ### Game Description Language for Real-time Games
 
@@ -21,13 +21,13 @@ All about the transfer of chunks of neural network from one game to another.  It
 - Can be combined with GDL-II.
 - Seems unlikely to catch on any time soon (considering that GDL-II hasn't become the norm).
 
-### Discounting and Pruning for Nested Playouts in General Game Playing
+### :microscope: Discounting and Pruning for Nested Playouts in General Game Playing
 
 - Nesting looks complicated (both conceptually and in computational expense).
-- Vaguely related thoughts triggered by this paper...
+- :microscope: Vaguely related thoughts triggered by this paper...
   - Perhaps we should take another look at discounting based on rollout depth.
   - Consider using a moving average for node utility (s.t. samples from the more recent and fully formed tree and more heavily weighted than old samples which were created when the tree had fewer nodes and therefore more randomness in the playouts).
-- The paper is directly applied to GGP.  It might well be promising if I can fully get my head round it (although some back-of-the-envelope calculations by Steve indicate that it might just be too expensive).
+- :microscope: The paper is directly applied to GGP.  It might well be promising if I can fully get my head round it (although some back-of-the-envelope calculations by Steve indicate that it might just be too expensive).
 
 ### Creating Action Heuristics for General Game Playing Agents
 
@@ -48,10 +48,10 @@ This paper fleshes out thoughts that we've previously had on detecting identical
 
 ### The GRL System: Learning Board Game Rules With Piece-Move Iterations
 
-- Leans game rules by wathcing games (no GDL)
+- Leans game rules by watching games (no GDL)
 - Not relevant (having read the abstract only).
 
-### MCTS Playouts Parallelization with a MPPA Architecture
+### :microscope: MCTS Playouts Parallelization with a MPPA Architecture
 
 - Mostly irrelevant when not on the MPPA architecture in question (which has extremely limited memory, buts lots of CPUs)
 - The paper repeated the claim that lead parallelization (as used by Sancho) is _worst_.  Either tree or root parallelization is better.  Seems hard to believe and may depend on exactly what is meant by leaf parallelization.  (If it's simply using multiple threads to rollout the same state - i.e. an increased sample size - then this is easily believable.  However, we're dubious that root parallelization is really better than leaf parallelization as implemented by Sancho with virtual losses.)
