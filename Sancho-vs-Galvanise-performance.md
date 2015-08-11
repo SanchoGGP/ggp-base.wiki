@@ -4,15 +4,15 @@ Single-threaded, state machine only, performance of Sancho & Galvanise from 15th
 
 | Game             | Sancho | Galvanise | S % of G   |
 | ---------------- | -----: | --------: | ---------: |
-| English Draughts |  6146  |  5569     | 110        |
 | Hex              |  1516  |  1374     | 110        |
-| Dots & Boxes     | 21707  | 21451     | 101        |
+| Reversi          |  2158  |  1614     | 134        |
 | Speed Chess      |  2238  |  3269     |  68        |
 | Checkers         |  3902  |  4464     |  87        |
-| Reversi          |  2158  |  1614     | 134        |
-| Ceph Micro       | 12748  | 11410     | 112        |
-| 9-board TTT      | 29112  | 19949     | 146        |
+| English Draughts |  6146  |  5569     | 110        |
 | Pentago          |  9563  |  9179     | 104        |
+| Ceph Micro       | 12748  | 11410     | 112        |
+| Dots & Boxes     | 21707  | 21451     | 101        |
+| 9-board TTT      | 29112  | 19949     | 146        |
 | C4               | 83860  | 78686     | 107        |
 
 ## Game searcher
@@ -21,13 +21,13 @@ Testing the full game tree searcher (multi-threaded) on Dots and Boxes & Connect
 
 | Game             | Sancho | Galvanise | S % of G   |
 | ---------------- | -----: | --------: | ---------: |
-| English Draughts | 19120  |           |            |
 | Hex              |  4580  |           |            |
-| Dots & Boxes     | 17921  | 90000     |  20        |
+| Reversi          |  4901  |           |            |
 | Speed Chess      |  6058  |           |            |
 | Checkers         | 13913  |           |            |
-| Reversi          |  4901  |           |            |
-| Ceph Micro       | 23246  |           |            |
-| 9-board TTT      | 23749  |           |            |
+| English Draughts | 19120  |           |            |
 | Pentago          | 23754  |           |            |
+| Ceph Micro       | 23246  |           |            |
+| Dots & Boxes     | 17921  | 90000     |  20        |
+| 9-board TTT      | 23749  |           |            |
 | C4               | 35609  | 160000    |  22        |
