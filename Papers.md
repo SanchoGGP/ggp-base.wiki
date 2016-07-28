@@ -24,6 +24,9 @@ See [[Parallel MCTS|Parallel-MCTS]] for a review of these papers.
 - [_A Principled Approach to the Problem of Chunking in UCT_](http://www.lamsade.dauphine.fr/~cazenave/cgw2015/Chee.pdf), Chee et al., 2015
 - [_UCD: Upper confidence bound for rooted directed acyclic graphs_](http://www.lamsade.dauphine.fr/~cazenave/papers/taai2010-final.pdf), Saffidine et al., 2012.
 
-## GIGA-15 Proceedings
+## GIGA Proceedings
 
-The [GIGA-15 Proceedings](http://giga15.ru.is/GIGA-15-Proceedings.pdf) contain a collection of papers, several of which are relevant.  These have been [reviewed from a Sancho perspective](https://github.com/SanchoGGP/ggp-base/wiki/GIGA-15-Reflections).
+The GIGA workshop is directly to related to General Game Playing and the proceedings typically contain useful papers.  The later proceedings have been reviewed from a Sancho perspective.
+
+- [GIGA-15](https://github.com/SanchoGGP/ggp-base/wiki/GIGA-15-Reflections)
+- [GIGA-16](https://github.com/SanchoGGP/ggp-base/wiki/GIGA-16-Reflections)
