@@ -2,7 +2,7 @@ These are personal reflections on the [GIGA-16 papers](http://giga16.ru.is/GIGA-
 
 ### Optimizing Propositional Networks
 
-This paper reviews the effectiveness of the basic propnet optimization steps that are available in `ggp-base`.  Sancho already does considerably more advanced propnet optimization, so nothing to learn here.  (The authors also appear to be incapable of spelling names correctly.  Steve Draper appears as "Darper" and Richard Emslie appears as Emsile.)
+This paper reviews the effectiveness of the basic propnet optimization steps that are available in `ggp-base`.  Sancho already does considerably more advanced propnet optimization, so nothing to learn here.  (The authors also appear to be incapable of spelling names correctly.  Steve Draper appears as "Darper" and Richard Emslie appears as "Emsile".)
 
 ### Grounding GDL Game Descriptions
 
@@ -15,6 +15,8 @@ This paper introduces an alternative method of grounding a game description.  Fo
 ### Stochastic Constraint Programming for General Game Playing with Imperfect Information
 
 ### Generating Sokoban Puzzle Game Levels with Monte Carlo Tree Search
+
+From reading the abstract, there's nothing relevant to Sancho here.
 
 ### An Investigation into the Effectiveness of Heavy Rollouts in UCT
 
