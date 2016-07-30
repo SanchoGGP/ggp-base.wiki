@@ -13,14 +13,14 @@
 
 ### Windows (& Linux with X11)
 
-`java -XX:+UseG1GC -Xmx5g -d64 -jar Sancho.jar`
+`java -XX:+UseG1GC -Xmx5g -Xss2m -d64 -jar Sancho.jar`
 
 ### Headless systems
 
 On headless systems, the basic invocation is...
 
-`java -XX:+UseG1GC -Xmx5g -d64 -jar Sancho.jar 9147 Sancho`
+`java -XX:+UseG1GC -Xmx5g -Xss2m -d64 -jar Sancho.jar 9147 Sancho`
 
 ...but this terminates after a single game, so you'll need to run in a loop.  For example, on Linux...
 
-`while :; do java -XX:+UseG1GC -Xmx5g -d64 -jar Sancho.jar 9147 Sancho; done`
+`while :; do java -XX:+UseG1GC -Xmx5g -Xss2m -d64 -jar Sancho.jar 9147 Sancho; done`
